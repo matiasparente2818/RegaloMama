@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños, Mamá! ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="bg-layer"></div>
+        <div class="bg-layer"></div>
+        <div class="bg-layer"></div>
+    </div>
+
+    <!-- Floating Audio Button -->
+    <audio id="bg-music" src="Resources/Los Nocheros - MamÃ, MamÃ.mp3" preload="auto" loop></audio>
+    <button id="floating-music-btn" class="glass" title="Reproducir música">🎵</button>
+
+    <div class="container glass">
+        <header>
+            <h1>¡Feliz Cumpleaños, Mamá! ❤️</h1>
+        </header>
+
+        <article class="message glass-panel">
+            <h2>¡Que Dios te bendiga siempre!</h2>
+            <p style="color:aliceblue">En este día tan especial, quiero darle gracias a Dios por tu vida. Sos mi pilar, mi ejemplo a seguir y una bendición enorme en mi camino. Que el Señor te llene de paz y alegría en este nuevo año.</p>
+            <span style="color:aliceblue">Te quiero muchísimo, Mamá ❤️</span>
+        </article>
+
+        <section class="gallery glass-panel">
+            <h3>- Momentos Inolvidables -</h3>
+            <div class="masonry-grid">
+                <div class="img-card"><img src="Resources/nosotros.jpg" alt="Nosotros"></div>
+                <div class="img-card"><img src="Resources/abuelo.jpg" alt="Recuerdo"></div>
+                <div class="img-card"><img src="Resources/mamayabuela.jpg" alt="Familia"></div>
+                <div class="img-card"><img src="Resources/viejovieja.jpeg" alt="Momento especial"></div>
+                <div class="img-card"><img src="Resources/20220828_195018.jpg" alt="Recuerdo especial"></div>
+                <div class="img-card"><img src="Resources/IMG_20220501_152958.jpg" alt="Festejo"></div>
+                <div class="img-card"><img src="Resources/IMG_20220719_230217.jpg" alt="Día increíble"></div>
+                <div class="img-card"><img src="Resources/20221216_181331.jpg" alt="Momento feliz"></div>
+            </div>
+        </section>
+
+        <section class="music-section glass-panel">
+            <h3>Un video especial para vos</h3>
+            <div class="video-container">
+                <video width="100%" height="auto" controls playsinline>
+                    <source src="https://res.cloudinary.com/dp2oavkr0/video/upload/v1778304958/Video_mam%C3%A1_comprimido_zxfmuv.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+        </section>
+
+        <section class="question-cards">
+            <div class="flip-card">
+                <div class="card-inner">
+                    <div class="front"><p>¿Quién es la mejor mamá del mundo?</p></div>
+                    <div class="back"><p>¡TU! ❤️</p></div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="card-inner">
+                    <div class="front"><p>¿Quién está siempre para mí?</p></div>
+                    <div class="back"><p>¡VOS! ✨</p></div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="card-inner">
+                    <div class="front"><p>¿Quién es la cumpleañera más linda?</p></div>
+                    <div class="back"><p>¡MAMÁ! 👑</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- JUEGO 1: WORDLE -->
+        <section class="game-section glass-panel">
+            <h3>Juego 1: Adiviná la palabra (4 letras)</h3>
+            <div id="wordle-grid" class="grid">
+                <!-- Se generan desde JS -->
+            </div>
+            <div class="controls">
+                <input type="text" id="guess-input" maxlength="4" placeholder="Escribí...">
+                <button id="guess-btn" class="btn">Intentar</button>
+            </div>
+            <p id="game-feedback"></p>
+        </section>
+
+        <!-- JUEGO 2: MEMORY MATCH -->
+        <section class="game-section glass-panel">
+            <h3>Juego 2: Memoria de Fotos</h3>
+            <p>Encontrá los pares de nuestras fotos favoritas.</p>
+            <div id="memory-grid" class="memory-grid">
+                <!-- Se generan desde JS -->
+            </div>
+            <p id="memory-feedback"></p>
+        </section>
+
+        <!-- JUEGO 3: ROMPECABEZAS -->
+        <section class="game-section glass-panel">
+            <h3>Juego 3: Rompecabezas Familiar</h3>
+            <p>Ordená las piezas para ver la foto.</p>
+            <div id="puzzle-container" class="puzzle-container">
+                <!-- Se generan desde JS -->
+            </div>
+            <p id="puzzle-feedback"></p>
+        </section>
+
+        <!-- JUEGO 4: SOPA DE LETRAS -->
+        <section class="game-section glass-panel">
+            <h3>Juego 4: Sopa de Letras</h3>
+            <p>Encontrá palabras que te describen (AMOR, VIDA, LINDA).</p>
+            <div id="wordsearch-grid" class="wordsearch-grid">
+                <!-- Se generan desde JS -->
+            </div>
+            <p id="wordsearch-feedback"></p>
+        </section>
+
+        <!-- JUEGO 5: CRUCIGRAMA -->
+        <section class="game-section glass-panel">
+            <h3>Juego 5: Crucigrama de Mamá</h3>
+            <p>Completa las palabras.</p>
+            <div id="crossword-container" class="crossword-container">
+                <!-- Se generan desde JS -->
+            </div>
+            <div id="crossword-clues" class="crossword-clues">
+                <div class="clue-list" id="clues-h">
+                    <strong>Horizontales:</strong>
+                    <ol>
+                    </ol>
+                </div>
+                <div class="clue-list" id="clues-v">
+                    <strong>Verticales:</strong>
+                    <ol>
+                    </ol>
+                </div>
+            </div>
+            <button id="check-crossword" class="btn">Comprobar</button>
+            <p id="crossword-feedback"></p>
+        </section>
+
+        <footer>
+            Hecho con ❤️ para el cumpleaños de la mejor mamá
+        </footer>
+    </div>
+
+    <!-- Lightbox for Image Gallery -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
